@@ -6,4 +6,6 @@
 
 [こちらから](https://sounosuke0919.github.io/assessment/assessment.html)
 
+### 診断結果の詳細
+
 [こちら](Results)
